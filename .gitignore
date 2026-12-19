@@ -1,0 +1,22 @@
+# Dependencies — never push these (recreated with npm install)
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local environment secrets (database URL etc.)
+.env
+.env.*
+!.env.example
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Misc
+.vercel
+coverage/
+*.tsbuildinfo

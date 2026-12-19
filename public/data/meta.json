@@ -1,0 +1,10 @@
+{
+  "source": "visualpharm/visa-free-dataset (verified consular & embassy updates)",
+  "sourceUrl": "https://github.com/visualpharm/visa-free-dataset",
+  "originalSource": "https://www.passportindex.org/",
+  "commit": "83c8ebfaf6b02d5036dc5315ff5adca8576c04fe",
+  "datasetDate": "2026-11-02",
+  "retrievedAt": "2026-12-16",
+  "license": "MIT",
+  "note": "Open dataset maintained with documented embassy and consular announcements. Rules not individually verified by VISA WORLD are marked accordingly; confirm with official government sources before travel."
+}
