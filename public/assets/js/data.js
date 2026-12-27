@@ -6,6 +6,10 @@
 (function (global) {
   "use strict";
 
+  var VISA_OVERRIDES = {
+    MA: { TH: "e-visa" }
+  };
+
   var CATEGORY = {
     "visa-free": { label: "Visa-free", short: "Visa-free", color: "#22c55e", order: 1 },
     "voa": { label: "Visa on arrival", short: "Visa on arrival", color: "#eab308", order: 2 },
@@ -238,6 +242,13 @@
       fetchJson("/data/countries.json")
     ]).then(function (results) {
       state.rules = results[0].rules;
+      Object.keys(VISA_OVERRIDES).forEach(function (p) {
+        if (!state.rules[p]) state.rules[p] = {};
+        Object.keys(VISA_OVERRIDES[p]).forEach(function (d) {
+          state.rules[p][d] = VISA_OVERRIDES[p][d];
+        });
+      });
+
       state.meta = results[0].meta;
       state.countries = results[1];
       if (config.supabaseUrl && config.supabaseAnonKey) {
